@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatGroq(model="llama-3.3-70b-versatile", disable_streaming=False)
+model = ChatGroq(model="openai/gpt-oss-120b", disable_streaming=False)
 
 from langgraph.graph.message import add_messages
 
